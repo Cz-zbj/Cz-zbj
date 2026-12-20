@@ -27,7 +27,7 @@ I'm **Cristiano Zhou**, a Computer Engineering student at the **Faculty of Scien
 |---|---|---|
 | [**Smart & Green Gaming**](https://github.com/Cz-zbj/smart-green-gaming) | Automated energy-consumption benchmarks for Android games (LASIGE) | Python · ADB · Java UI Automator |
 | [**pes-harness**](https://github.com/Cz-zbj/pes-harness) | Reusable harness that sets up projects for AI coding agents (CLI, Docker, CI) | Python · Copier · Docker · GitHub Actions |
-| **Travel Assistance DB** | Relational database design and SQL queries for travel assistance management | SQL · Oracle |
+| [**Roadside Assistance DB**](https://github.com/Cz-zbj/sibd-assistencias-em-viagem) | Relational database for a roadside assistance service: ER model, SQL schema, queries and a PL/SQL package | SQL · PL/SQL · Oracle |
 | [**Neural Network in Haskell**](https://github.com/Cz-zbj/haskell-neural-network) | Configurable neural network built from scratch, with property-based tests | Haskell · QuickCheck |
 
 ---
