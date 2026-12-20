@@ -15,8 +15,9 @@
 I'm **Cristiano Zhou**, a Computer Engineering student at the **Faculty of Sciences of the University of Lisbon (FCUL)**.
 
 - 🔬 Summer research at **LASIGE**: automating energy testing of Android games (*Smart & Green Gaming*)
-- 🌱 Currently learning: **Operating Systems**, **Docker** and AI-assisted development
+- 🤖 Co-developed [**pes-harness**](https://github.com/Cz-zbj/pes-harness), a project generator for AI coding agents (Claude Code, Codex, Cursor)
 - 🎯 Interested in software engineering, data and AI
+- 🙋 Volunteer at **Web Summit 2026**
 - 🌍 Languages: Chinese · Portuguese · English
 
 ---
